@@ -12,12 +12,12 @@ Splash is a C++ framework designed to allow anyone to create capable AI models w
 Utilities which allow users to save networks easily and load datasets automatically help create a 
 streamlined development workflow. 
 
-Whilst currently in an early development phase, at this point in time Splash is capable of producing:
-- Multilayer networks with a variety of available activations
-- Partial convolutional networks with max pooling
-- SGD optimization with an MSE loss
-- Network Saving/Loading functionality
-- A dataset loader tool
+Splash is capable of:
+- Creating multilayer networks with a variety of available activations
+- Creating hybrid convolutional networks with max pooling
+- SGD optimization (MSE loss)
+- Exporting networks (+ loading/running exported networks)
+- Advanced dataset handling through the loader toolset
 
 In time I would like to really elaborate on this, adding support for diferent forms of pooling, more optimization algorithms, reinforcement learning and more.
 
