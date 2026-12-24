@@ -24,7 +24,7 @@ In time I would like to really elaborate on this, adding support for diferent fo
 # Roadmap
 
 - Add support for softmax actiavtion
-- Add support for fully convvolutional networks
+- Add support for fully convolutional networks
 - Add support for graphical analysis of network performance
 - Add new optimization algorithms and LR decay
 - Support reinforcement learning, transformers, NERFs
